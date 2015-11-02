@@ -43,3 +43,5 @@ blacklight's syntax is somewhat in flux, but some current syntactic differences 
 - blacklight uses the `print` operation for much the same purpose as Forth's `.` "dot" word (but see below)
 - blacklight uses `.`s to delimit WordVector (`WV`) literals (this will change to the `[]` pair in the near future)
 - blacklight uses `@` to indicate the current-stack, while in Forth it means to "fetch" a number from an address
+- blacklight uses the `()` pair to delimit vector literals, while the closest in Forth might be the `allot` word for allocating named cell offsets
+- blacklight uses `;;` for start a comment and ends on a newline, while Forth uses the `()` pair to delimit comment start and end.
