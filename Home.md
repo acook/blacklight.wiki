@@ -11,5 +11,4 @@ Documentation
 FAQ
 ===
 
-- What are the differences between blacklight and other concatenative languages like Forth?
-- [[blacklight is not forth]]
+- What are the differences between blacklight and other concatenative languages like Forth? [[blacklight is not forth]]
