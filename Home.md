@@ -6,6 +6,7 @@ Documentation
 
 - [[Operations]] are the building blocks of a blacklight program.
 - Operations [Cheatsheet](https://docs.google.com/spreadsheets/d/1Kz5zFMtGjBrdEHrHySFmB5UttQ6lXcKM6C-2iz5VDiM)
+- [[Meet the Stacks]] - An introduction to the stacks in blacklight.
 
 Development
 ===========
