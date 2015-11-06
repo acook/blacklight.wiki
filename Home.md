@@ -20,8 +20,8 @@ FAQ
 
 - What are the differences between blacklight and other concatenative languages like Forth? [[blacklight is not forth]]
 
-Futher Reading
----------------
+Further Reading
+===============
 
 There is a rich history of languages like blacklight and as a result there is a lot of pre-existing information to introduce you to these concepts.
 
