@@ -11,8 +11,9 @@ Documentation
 Development
 ===========
 
-- For bugs, adds them right here in [Github Issues](https://github.com/acook/blacklight/issues/new)
-- The [roadmap and progress](https://trello.com/b/vygKBL4j/blacklight) is hosted by Trello
+- Report bugs on [Github Issues](https://github.com/acook/blacklight/issues/new).
+- [[The Roadmap]] is right here on the Wiki.
+- [The Trello Board](https://trello.com/b/vygKBL4j/blacklight) tracks progress.
 - If you want to contribute, check out the [Contributor Agreement and other contributing info](https://github.com/acook/blacklight/blob/master/CONTRIBUTING.markdown).
 
 FAQ
