@@ -27,11 +27,8 @@ I'm going by [SemVer](http://semver.org/) on this project and I'll be avoiding n
     - ssl
     - gzip
 - **nera**    - blacklight *la massima*, version 3.x
-  - port to C or LLVM bytecode
-    - reimplement slices, utf-8 code points, reactor/threading & scheduling, etc
-    - benchmark arrays vs linked-lists for stacks, queues, lists (vectors), etc
   - enhanced low level features
-    - C-compatible FFI
+    - FFI
     - ability to embed blacklight in other programs
   - implementation detail changes as informed by experience and suggestions collected from prior phases
 
