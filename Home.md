@@ -15,6 +15,13 @@ Development
 - [The Trello Board](https://trello.com/b/vygKBL4j/blacklight) tracks progress.
 - If you want to contribute, check out the [Contributor Agreement and other contributing info](https://github.com/acook/blacklight/blob/master/CONTRIBUTING.markdown).
 
+BLVM: blacklight as a Virtual Machine
+=====================================
+
+The `blacklight` Virtual Machine is a type-safe high-level stack-based abstract computing machine with concurrency and prototype primitives.
+
+The BLVM is not decended from any other VM specification yet has some superficial similarities to the [Java Virtual Machine](https://en.wikipedia.org/wiki/Java_virtual_machine) and the [BEAM VM](https://en.wikipedia.org/wiki/Erlang_(programming_language)) due to having some common goals.
+
 BLPL: blacklight as a Programming Language
 ==========================================
 
