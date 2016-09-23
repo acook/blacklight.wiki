@@ -18,7 +18,7 @@ Development
 BLPL: blacklight as a Programming Language
 ==========================================
 
-`blacklight` at its core is a virtual machine and the *blacklight language* is like the assembly language for that virtual machine as it mirrors the underlying semantics and instructions as closely as possible. 
+`blacklight` at its core is a virtual machine and the *blacklight Programming Language* is like the assembly language for that virtual machine that mirrors the underlying semantics and instructions as closely as possible. 
 
 Used standalone it is very similar to concatenative languages like [Factor](http://factorcode.org/), [Postscript](https://en.wikipedia.org/wiki/PostScript), and most notably [Forth](https://en.wikipedia.org/wiki/Forth_(programming_language)).
 
