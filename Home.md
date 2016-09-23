@@ -1,6 +1,5 @@
 Welcome to the blacklight wiki!
 
-
 Documentation
 =============
 
@@ -16,29 +15,12 @@ Development
 - [The Trello Board](https://trello.com/b/vygKBL4j/blacklight) tracks progress.
 - If you want to contribute, check out the [Contributor Agreement and other contributing info](https://github.com/acook/blacklight/blob/master/CONTRIBUTING.markdown).
 
-FAQ
-===
+BLPL: blacklight as a Programming Language
+==========================================
 
-- What are the differences between blacklight and other concatenative languages like Forth? [[blacklight is not forth]]
+`blacklight` at its core is a virtual machine and the *blacklight language* is like the assembly language for that virtual machine as it mirrors the underlying semantics and instructions as closely as possible. 
 
-Further Reading
-===============
+Used standalone it is very similar to concatenative languages like [Factor](http://factorcode.org/), [Postscript](https://en.wikipedia.org/wiki/PostScript), and most notably [Forth](https://en.wikipedia.org/wiki/Forth_(programming_language)).
 
-There is a rich history of languages like blacklight and as a result there is a lot of pre-existing information to introduce you to these concepts.
+[Click here for more information about BLPL.](https://github.com/acook/blacklight/wiki/BLPL)
 
-### Resources
-
-- [Why Concatenative Programming Matters (An Introduction)](http://evincarofautumn.blogspot.com/2012/02/why-concatenative-programming-matters.html)
-- [The Joy of Concatenative Languages](http://www.codecommit.com/blog/cat/the-joy-of-concatenative-languages-part-1)
-- [Concatenative Languages on C2](http://c2.com/cgi/wiki?ConcatenativeLanguage)
-- [Concatenative Programming on Wikipedia](https://en.wikipedia.org/wiki/Concatenative_programming_language)
-- [Stack-Oriented Programming on Wikipedia](https://en.wikipedia.org/wiki/Stack-oriented_programming_language)
-- [Cool Stuff Built in Forth](http://www.forth.org/successes.html) (hint: NASA used it)
-- [Concatenative Programming Wiki](http://concatenative.org)
-
-### Other concatenative Languages
-
-- [Forth](https://en.wikipedia.org/wiki/Forth_(programming_language)) - this is the big one, the granddaddy of them all
-- [JS-FORTH](https://repl.it/languages/forth) - fun to play around with in your browser
-- [Factor](http://factorcode.org/) - a cool modern concatenative language
-- [Postscript](https://en.wikipedia.org/wiki/PostScript) - most printers use Postscript to do their jobs
